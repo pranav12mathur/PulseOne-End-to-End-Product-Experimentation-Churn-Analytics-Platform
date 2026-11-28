@@ -1,0 +1,86 @@
+{
+  "data_quality": {
+    "users_raw_rows": 25100,
+    "users_clean_rows": 25000,
+    "users_duplicates_removed": 100,
+    "users_missing_country_imputed": 374,
+    "users_missing_channel_imputed": 198,
+    "sessions_raw_rows": 219720,
+    "sessions_clean_rows": 219053,
+    "sessions_duplicates_removed": 657,
+    "sessions_bot_outliers_capped": 25,
+    "sessions_negative_duration_dropped": 10,
+    "billing_raw_rows": 37266,
+    "billing_clean_rows": 37256,
+    "billing_negative_amounts_dropped": 10,
+    "referential_integrity_passed": true
+  },
+  "pandas_vs_polars_benchmark": {
+    "pandas_ms": 470.44,
+    "polars_ms": 58.52,
+    "polars_speedup_x": 8.04
+  },
+  "simpsons_paradox": {
+    "early_overall_conv_pct": 24.22,
+    "recent_overall_conv_pct": 26.86,
+    "overall_delta_pp": 2.65,
+    "within_channel_rate_effect_pp": 3.48,
+    "channel_mix_shift_effect_pp": -0.83
+  },
+  "ab_experiment": {
+    "experiment_id": "exp_smart_onboarding_v2",
+    "n_control": 4127,
+    "n_treatment": 4235,
+    "srm_chi2": 1.3949,
+    "srm_p_value": 0.2376,
+    "srm_passed": true,
+    "power_required_n_per_arm": 4609,
+    "conversion_control_pct": 22.97,
+    "conversion_treatment_pct": 26.87,
+    "conversion_abs_lift_pp": 3.9,
+    "conversion_rel_lift_pct": 16.98,
+    "conversion_p_value": 3.8e-05,
+    "conversion_ci95_pp": [
+      2.05,
+      5.75
+    ],
+    "cuped_conv_p_value": 2e-05,
+    "cuped_variance_reduction_pct": 4.29,
+    "cuped_conv_ci95_pp": [
+      2.14,
+      5.76
+    ],
+    "d7_act_control_pct": 49.58,
+    "d7_act_treatment_pct": 56.34,
+    "d7_act_lift_pp": 6.76,
+    "d7_act_p_value": 0.0,
+    "rpu_control_usd": 5.38,
+    "rpu_treatment_usd": 6.87,
+    "rpu_lift_usd": 1.49,
+    "rpu_welch_p_value": 0.0,
+    "rpu_mannwhitney_p_value": 1e-06,
+    "rpu_bootstrap_ci95_usd": [
+      0.99,
+      1.99
+    ],
+    "guardrail_latency_ctrl_ms": 420.6,
+    "guardrail_latency_treat_ms": 447.1,
+    "guardrail_latency_delta_ms": 26.5,
+    "guardrail_latency_p_value": 0.0,
+    "ship_recommendation": "SHIP TO 100% (Stat-Sig Positive Lift, Guardrail Acceptable)"
+  },
+  "segmentation_silhouette": 0.266,
+  "churn_model": {
+    "n_mature_paid_users": 5208,
+    "churn_90d_rate_pct": 30.86,
+    "logreg_roc_auc": 0.8415,
+    "logreg_pr_auc": 0.717,
+    "xgb_roc_auc": 0.8647,
+    "xgb_pr_auc": 0.7401,
+    "xgb_brier_score": 0.1348,
+    "top_decile_lift": 2.89,
+    "optimal_prob_threshold": 0.51,
+    "projected_net_retention_roi_usd": 958.4,
+    "targeted_users_count": 299
+  }
+}

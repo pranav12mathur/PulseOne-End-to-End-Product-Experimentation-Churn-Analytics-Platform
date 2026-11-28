@@ -1,0 +1,16 @@
+{
+  "users_raw_rows": 25100,
+  "users_clean_rows": 25000,
+  "users_duplicates_removed": 100,
+  "users_missing_country_imputed": 374,
+  "users_missing_channel_imputed": 198,
+  "sessions_raw_rows": 219720,
+  "sessions_clean_rows": 219053,
+  "sessions_duplicates_removed": 657,
+  "sessions_bot_outliers_capped": 25,
+  "sessions_negative_duration_dropped": 10,
+  "billing_raw_rows": 37266,
+  "billing_clean_rows": 37256,
+  "billing_negative_amounts_dropped": 10,
+  "referential_integrity_passed": true
+}
